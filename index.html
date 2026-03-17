@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille Technologique : OpenCV</title>
+    <style>
+        :root {
+            --primary-color: #5C6BC0;
+            --secondary-color: #263238;
+            --accent-color: #00E676;
+            --text-color: #333;
+            --bg-color: #f4f7f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: var(--secondary-color);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--primary-color);
+        }
+
+        nav {
+            background: #fff;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 1000;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-top: 0;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--accent-color);
+            color: var(--secondary-color);
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8f9fa;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        code {
+            background: #eee;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Veille Technologique : OpenCV</h1>
+    <p>La vision par ordinateur au service de l'innovation</p>
+</header>
+
+<nav>
+    <a href="#intro">Introduction</a>
+    <a href="#concept">Concepts</a>
+    <a href="#ecosysteme">Écosystème</a>
+    <a href="#cas-usage">Cas d'usage</a>
+    <a href="#conclusion">Conclusion</a>
+</nav>
+
+<div class="container">
+
+    <section id="intro">
+        <h2>1. Introduction</h2>
+        <p>
+            <strong>OpenCV</strong> (Open Source Computer Vision Library) est une bibliothèque open-source de premier plan dédiée à la vision par ordinateur et au traitement d'images. Lancée par Intel en 1999, elle est devenue le standard de l'industrie pour le développement d'applications temps réel. 
+        </p>
+        <p>
+            Elle offre plus de 2500 algorithmes optimisés capables d'identifier des visages, de suivre des objets en mouvement, d'extraire des modèles 3D et de classer des actions humaines dans des vidéos.
+        </p>
+    </section>
+
+    <section id="concept">
+        <h2>2. Concepts Fondamentaux</h2>
+        <p>OpenCV repose sur plusieurs piliers techniques :</p>
+        <ul>
+            <li><strong>Traitement Matriciel :</strong> Les images sont traitées comme des matrices NumPy (en Python), permettant des calculs mathématiques rapides.</li>
+            <li><strong>Filtrage et Transformation :</strong> Détection de contours (Canny), flou gaussien, et transformations géométriques.</li>
+            <li><strong>Espaces de Couleurs :</strong> Manipulation des formats BGR, RGB, HSV et niveaux de gris.</li>
+            <li><strong>Deep Learning :</strong> Intégration du module <code>dnn</code> pour exécuter des modèles pré-entraînés (TensorFlow, PyTorch, Caffe).</li>
+        </ul>
+    </section>
+
+    <section id="ecosysteme">
+        <h2>3. Langages et Plateformes</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Langage</th>
+                    <th>Avantages</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>C++</strong></td>
+                    <td>Performances maximales, idéal pour les systèmes embarqués.</td>
+                </tr>
+                <tr>
+                    <td><strong>Python</strong></td>
+                    <td>Développement rapide, syntaxe simple, large communauté.</td>
+                </tr>
+                <tr>
+                    <td><strong>Java</strong></td>
+                    <td>Utilisé principalement pour le développement Android.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>Elle est compatible avec Windows, Linux, macOS, Android et iOS.</p>
+    </section>
+
+    <section id="cas-usage">
+        <h2>4. Cas d'Usage Actuels</h2>
+        <div class="tag">Sécurité</div>
+        <p>Reconnaissance faciale et surveillance intelligente pour la détection d'intrusions.</p>
+        
+        <div class="tag">Automobile</div>
+        <p>Systèmes d'aide à la conduite (ADAS), détection de lignes sur la route et de panneaux de signalisation.</p>
+        
+        <div class="tag">Santé</div>
+        <p>Analyse d'imagerie médicale (IRM, rayons X) pour l'aide au diagnostic.</p>
+        
+        <div class="tag">Industrie</div>
+        <p>Contrôle qualité automatique sur les lignes de production via l'inspection visuelle.</p>
+    </section>
+
+    <section id="conclusion">
+        <h2>5. Conclusion</h2>
+        <p>
+            OpenCV reste un outil incontournable en 2026 pour tout développeur souhaitant intégrer des capacités visuelles à ses projets. Sa capacité à évoluer et à s'intégrer avec les frameworks modernes d'intelligence artificielle en fait un pilier de la transition vers des systèmes autonomes.
+        </p>
+        <p>
+            <em>Perspective :</em> L'avenir d'OpenCV réside dans l'optimisation pour les puces spécialisées (NPU) et l'Edge Computing, permettant une IA visuelle puissante directement sur les petits appareils sans dépendre du cloud.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 - Document de Veille Technologique - OpenCV</p>
+</footer>
+
+</body>
+</html>
